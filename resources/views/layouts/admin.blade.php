@@ -61,11 +61,20 @@
             <header class="h-16 bg-white border-b border-stone-200 px-6 flex items-center justify-between gap-4">
                 @php
                     $isKamar = request()->routeIs('admin.kamar*');
+                    $isBooking = request()->routeIs('admin.booking*');
+
+                    $searchAction = $isKamar
+                        ? route('admin.kamar')
+                        : ($isBooking ? route('admin.booking') : route('admin.penyewa'));
+
+                    $searchPlaceholder = $isKamar
+                        ? 'Cari kamar...'
+                        : ($isBooking ? 'Cari pemesan, kamar...' : 'Cari penyewa, kamar...');
                 @endphp
-                <form method="GET" action="{{ $isKamar ? route('admin.kamar') : route('admin.penyewa') }}" class="w-full max-w-md relative">
+                <form method="GET" action="{{ $searchAction }}" class="w-full max-w-md relative">
                     <x-admin-icon name="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
                     <input type="text" name="q" value="{{ request('q') }}"
-                           placeholder="{{ $isKamar ? 'Cari kamar...' : 'Cari penyewa, kamar...' }}"
+                           placeholder="{{ $searchPlaceholder }}"
                            class="w-full rounded-full border border-stone-200 bg-stone-50/70 pl-10 pr-4 py-2 text-sm focus:outline-none focus:border-[#0b1f3a]">
                 </form>
 
