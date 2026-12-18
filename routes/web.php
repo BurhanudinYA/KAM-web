@@ -4,6 +4,8 @@ use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\Admin\PenyewaController;
 use App\Http\Controllers\Admin\KamarController;
 use App\Http\Controllers\Admin\BookingController;
+use App\Http\Controllers\Admin\PembayaranController;
+
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -25,13 +27,11 @@ Route::prefix('admin')->name('admin.')->group(function () {
     Route::get('/booking', [BookingController::class, 'index'])->name('booking');
     Route::patch('/booking/{id}', [BookingController::class, 'update'])->name('booking.update')->whereNumber('id');
     Route::delete('/booking/{id}', [BookingController::class, 'destroy'])->name('booking.destroy')->whereNumber('id');
-    
-    Route::view('/pembayaran', 'admin.placeholder', ['judul' => 'Kelola Pembayaran'])->name('pembayaran');
+
+    Route::get('/pembayaran', [PembayaranController::class, 'index'])->name('pembayaran');
+    Route::patch('/pembayaran/{id}', [PembayaranController::class, 'update'])->name('pembayaran.update')->whereNumber('id');
+    Route::delete('/pembayaran/{id}', [PembayaranController::class, 'destroy'])->name('pembayaran.destroy')->whereNumber('id');
+
     Route::view('/laporan', 'admin.placeholder', ['judul' => 'Laporan'])->name('laporan');
 });
-
-
-
-// di dalam Route::prefix('admin')->name('admin.')->group(...)
-
 
