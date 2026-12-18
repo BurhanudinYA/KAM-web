@@ -62,14 +62,19 @@
                 @php
                     $isKamar = request()->routeIs('admin.kamar*');
                     $isBooking = request()->routeIs('admin.booking*');
+                    $isPembayaran = request()->routeIs('admin.pembayaran*');
 
                     $searchAction = $isKamar
                         ? route('admin.kamar')
-                        : ($isBooking ? route('admin.booking') : route('admin.penyewa'));
+                        : ($isBooking
+                            ? route('admin.booking')
+                            : ($isPembayaran ? route('admin.pembayaran') : route('admin.penyewa')));
 
                     $searchPlaceholder = $isKamar
                         ? 'Cari kamar...'
-                        : ($isBooking ? 'Cari pemesan, kamar...' : 'Cari penyewa, kamar...');
+                        : ($isBooking
+                            ? 'Cari pemesan, kamar...'
+                            : ($isPembayaran ? 'Cari pembayaran...' : 'Cari penyewa, kamar...'));
                 @endphp
                 <form method="GET" action="{{ $searchAction }}" class="w-full max-w-md relative">
                     <x-admin-icon name="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
