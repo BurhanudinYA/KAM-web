@@ -17,7 +17,7 @@
 }
 
 .home-footer-link {
-    @apply hover::text-white transition;
+    @apply hover:text-white transition;
 }
 
 .home-footer-copy {

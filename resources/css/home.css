@@ -17,7 +17,7 @@
 }
 
 .hero-content {
-    @apply lg:cool-span-5 spcae-y-6;
+    @apply lg:col-span-5 space-y-6;
 }
 
 .hero-badge {
@@ -25,11 +25,11 @@
 }
 
 .hero-badge-dot {
-    @apply w-2 h-2 rounded-full bf-[#C50D4B];
+    @apply w-2 h-2 rounded-full bg-[#C50D4B];
 }
 
 .hero-title {
-    @apply text-3xl sm:text-4cl lg:text-[40px] font-bold text-[#022140] leading-tight tracking-tight;
+    @apply text-3xl sm:text-4xl lg:text-[40px] font-bold text-[#022140] leading-tight tracking-tight;
 }
 
 .hero-subtitle {
