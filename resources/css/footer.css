@@ -1,4 +1,4 @@
-@reference "tailwindcss"
+@reference "tailwindcss";
 
 .home-footer {
     @apply bg-[#022140] text-white py-10 mt-auto;
