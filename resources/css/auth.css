@@ -1,0 +1,63 @@
+.auth-body {
+    @apply bg-[#FDFBF9] min-h-screen flex flex-col items-center justify-center p-4 font-sans antialiased text-slate-800;
+}
+
+.auth-card {
+    #apply w-full max-w-[420px] bg-white rounded-xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border-t-[3px] border-[#C59D4B] px-8 py-10;
+}
+
+.auth-header {
+    @apply text-center mb-8;
+}
+
+.auth-title {
+    @apply text-[28px] font-bold tracking-tight text-[#022140];
+}
+
+.auth-subtitle {
+    @apply text-sm text-slate-500 mt-1;
+}
+
+.auth-form {
+    @apply space-y-4;
+}
+
+.auth-form-login {
+    @apply space-y-5;
+}
+
+.auth-label {
+    @apply block text-[11px] font-semibold uppercase tracking-wider text-slate-500 mb-1.5;
+}
+
+.auth-label-row {
+    @apply flex items-center justify-between mb-2;
+}
+
+.auth-input-wrapper {
+    @apply relative;
+}
+
+.auth-input-icon {
+    @apply absolute inset-y-0 left-0 flex items-center pl-3.5 text-slate-400 pointer-events-none;
+}
+
+.auth-input {
+    @apply w-full pl-10 pr-4 py-2.5 text-sm border border-slate-200 rounded-lg transition placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-[#022140]/20 focus:border-[#022140];
+}
+
+.auth-button {
+    @apply w-full bg-[#022140] hover:bg-[#032f5c] text-white font-semibold text-sm py-2.5 rounded-lg transition duration-200 cursor-pointer mt-2;
+}
+
+.auth-forgot-link {
+    @apply text-[11px] font-semibold text-[#022140] hover:underline;
+}
+
+.auth-footer {
+    @apply mt-6 text-center text-[13px] text-slate-600;
+}
+
+.auth-footer-link {
+    @apply font-semibold text-[#022140] underline hover:text-[#032f5c];
+}
