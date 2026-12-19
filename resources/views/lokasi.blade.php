@@ -14,7 +14,7 @@
 
             <div class="lokasi-grid">
                 <div class="lokasi-map-wrapper">
-                    <iframe class="lokasi-map-iframe" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" src="https://maps.app.goo.gl/Tv8DMqkoh7iepME38"></iframe>
+                    <iframe class="lokasi-map-iframe" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5049.379987083424!2d107.4610915!3d-6.877772999999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68fb11487aeab3%3A0xf5cda98e9caa1617!2sKost%20Aki%20Maman!5e1!3m2!1sid!2sid!4v1797681015817!5m2!1sid!2sid"></iframe>
 
                     <div class="lokasi-map-card">
                         <div class="lokasi-map-pin">
@@ -22,11 +22,12 @@
                                 <path fill-rule="evenodd" d="M11.54 22.351l.07.04.028.016a.76.76 0 00.723 0l.028-.015.071-.041a16.975 16.975 0 001.144-.742 19.58 19.58 0 002.683-2.282c1.944-1.99 3.963-4.98 3.963-8.827a8.25 8.25 0 00-16.5 0c0 3.846 2.02 6.837 3.963 8.827a19.58 19.58 0 002.682 2.282 16.975 16.975 0 001.145.742zM12 13.5a3 3 0 100-6 3 3 0 000 6z" clip-rule="evenodd" />
                             </svg>
                         </div>
-                        <div class="lokasi-map-card-title">Kos Aki Maman</div>
-                        <div class="lokasi-map-desc">Premium Boarding House</div>
+                        <div>
+                            <div class="lokasi-map-card-title">Kos Aki Maman</div>
+                            <div class="lokasi-map-desc">Premium Boarding House</div>
+                        </div>
                     </div>
                 </div>
-            </div>
 
             <div class="lokasi-sidebar">
                 <div class="lokasi-card">
