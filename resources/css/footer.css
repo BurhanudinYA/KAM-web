@@ -1,0 +1,25 @@
+@reference "tailwindcss";
+
+.home-footer {
+    @apply bg-[#022140] text-white py-10 mt-auto;
+}
+
+.home-footer-inner {
+    @apply max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center text-center space-y-5;
+}
+
+.home-footer-brand {
+    @apply text-lg font-bold text-[#E9C46A] tracking-tight;
+}
+
+.home-footer-links {
+    @apply flex flex-wrap justify-center gap-x-6 gap-y-2 text-xs text-slate-300;
+}
+
+.home-footer-link {
+    @apply hover:text-white transition;
+}
+
+.home-footer-copy {
+    @apply text-[11px] text-slate-400 pt-2 border-t border-white/10 w-full max-w-md;
+}
