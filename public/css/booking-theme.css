@@ -1,0 +1,101 @@
+
+:root {
+    --bk-bg: #f6f7f9;
+    --bk-card: #ffffff;
+    --bk-text: #1f2937;
+    --bk-muted: #6b7280;
+    --bk-primary: #0f766e;
+    --bk-border: #e5e7eb;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, sans-serif;
+    background: var(--bk-bg);
+    color: var(--bk-text);
+}
+
+.bk-header {
+    background: var(--bk-card);
+    border-bottom: 1px solid var(--bk-border);
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.bk-brand {
+    font-weight: 700;
+    color: var(--bk-primary);
+    text-decoration: none;
+    font-size: 1.1rem;
+}
+
+.bk-nav {
+    display: flex;
+    gap: 16px;
+}
+
+.bk-nav a {
+    color: var(--bk-text);
+    text-decoration: none;
+}
+
+.bk-container {
+    max-width: 900px;
+    margin: 32px auto;
+    padding: 0 20px;
+}
+
+.bk-card {
+    background: var(--bk-card);
+    border: 1px solid var(--bk-border);
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.bk-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.bk-field label {
+    display: block;
+    font-size: 0.9rem;
+    margin-bottom: 6px;
+    color: var(--bk-muted);
+}
+
+.bk-field input,
+.bk-field select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--bk-border);
+    border-radius: 8px;
+    font: inherit;
+}
+
+.bk-btn {
+    background: var(--bk-primary);
+    color: #fff;
+    border: 0;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font: inherit;
+    cursor: pointer;
+}
+
+.bk-alert {
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    color: #065f46;
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
