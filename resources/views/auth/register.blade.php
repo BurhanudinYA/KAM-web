@@ -1,6 +1,6 @@
 @extends('layouts.auth')
 
-section('title', 'Daftar')
+@section('title', 'Daftar')
 @section('subtitle', 'Buat akun calon penyewa baru')
 
 @section('content')

@@ -1,9 +1,11 @@
+@reference "tailwindcss";
+
 .auth-body {
     @apply bg-[#FDFBF9] min-h-screen flex flex-col items-center justify-center p-4 font-sans antialiased text-slate-800;
 }
 
 .auth-card {
-    #apply w-full max-w-[420px] bg-white rounded-xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border-t-[3px] border-[#C59D4B] px-8 py-10;
+    @apply w-full max-w-[420px] bg-white rounded-xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border-t-[3px] border-[#C59D4B] px-8 py-10;
 }
 
 .auth-header {
