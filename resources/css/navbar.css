@@ -17,15 +17,15 @@ home-brand {
 }
 
 .home-nav-links {
-    @apply hidden md:flex items-center gap-8 text-sm font-medium text-slate-600;
+    @apply hidden md:flex items-center h-full text-sm font-medium text-slate-600;
 }
 
 .home-nav-link {
-    @apply hover:text-[#022140] transition;
+    @apply h-full flex items-center px-5 border-b-2 border-transparent hover:border-[#022140] hover:bg-[#022140]/5 hover:text-[#022140] transition duration-200;
 }
 
 .home-nav-link-active {
-    @apply text-[#022140] font-semibold;
+    @apply text-[#022140] font-semibold border-b-2 border-[#022140];
 }
 
 .home-nav-actions {
