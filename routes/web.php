@@ -68,3 +68,28 @@ Route::get('/', function () {
 Route::get('/login', fn () => view('auth.login'))->name('login');
 Route::get('/register', fn () => view('auth.register'))->name('register');
 Route::get('/lupa-kata-sandi', fn () => view('auth.forgot-password'))->name('password.request');
+
+Route::get('/lokasi', function () {
+    $fasilitasTerdekat = [
+        [
+            'nama' => 'IKEA Kota Baru Parahyangan',
+            'kategori' => 'Perabotan',
+            'jarak' => '2.4 km',
+            'icon' => 'bag',
+        ],
+        [
+            'nama' => 'Hejo Square KBP',
+            'kategori' => 'Belanja & Makan',
+            'jarak' => '1.8 km',
+            'icon' => 'store',
+        ],
+        [
+            'nama' => ' Stasiun Kereta Api & Whoosh Padalarang',
+            'kategori' => "Kereta Api & Kereta Cepat",
+            'jarak' => '7.5 km',
+            'icon' => 'train',
+        ],
+    ];
+
+    return view('lokasi', compact('fasilitasTerdekat'));
+})->name('lokasi');
