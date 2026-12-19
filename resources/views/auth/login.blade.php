@@ -18,10 +18,7 @@
     </div>
 
     <div>
-        <div class="auth-label-row">
-            <label for="passwrod" class="auth-label mb-0">Kata Sandi</label>
-            <a href="#" class="auth-forgot-link">Lupa Kata Sandi</a>
-        </div>
+        <label for="password" class="auth-label">Kata Sandi</label>
         <div class="auth-input-wrapper">
             <span class="auth-input-icon">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
@@ -29,6 +26,9 @@
                 </svg>
             </span>
             <input type="password" name="password" id="password" placeholder="••••••••" required class="auth-input">
+        </div>
+        <div class="flex justify-end mt-2">
+            <a href="{{ route('password.request') }}" class="auth-forgot-link">Lupa Kata Sandi?</a>
         </div>
     </div>
 
