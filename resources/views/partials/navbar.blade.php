@@ -11,7 +11,7 @@
 
         <nav class="home-nav-links">
             <a href="{{ route('home') }}#beranda" class="home-nav-link {{ request()->routeIs('home') ? 'home-nav-link-active' : '' }}">Beranda</a>
-            <a href="{{ route('home') }}#kamar" class="home-nav-link">Kamar</a>
+            <a href="{{ route('kamar.index') }}" class="home-nav-link {{ request()->routeIs('kamar.*') ? 'home-nav-link-active' : '' }}">Kamar</a>
             <a href="{{ route('home') }}#fasilitas" class="home-nav-link">Fasilitas</a>
             <a href="{{ route('home') }}#aturan" class="home-nav-link">Aturan Kos</a>
             <a href="{{ route('lokasi') }}" class="home-nav-link {{ request()->routeIs('lokasi') ? 'home-nav-link-active' : '' }}">Lokasi</a>
