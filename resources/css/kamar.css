@@ -1,0 +1,283 @@
+@reference "tailwindcss";
+
+.kamar-page-section {
+    @apply py-10 lg:py-14 bg-[#FDFBF9];
+}
+
+.kamar-page-header {
+    @apply max-w-2xl mb-8;
+}
+
+.kamar-page-title {
+    @apply text-3xl sm:text-4xl font-bold text-[#022149] tracking-tight;
+}
+
+.kamar-page-subtitle {
+    @apply text-sm text-slate-500 mt-2 leading-relaxed;
+}
+
+.kamar-layout {
+    @apply grid grid-cols01 lg:grid-cols-12 gap-8 items-start;
+}
+
+.kamar-filter-card {
+    @apply lg:col-span-3 bg-white rounded-2xl border border-slate-200 p-5 shadow-[0_4px_16px_rgb(0,0,0,0.03)] lg:sticky lg:top-24;
+}
+
+.kamar-filter-header {
+    @apply flex items-center justify-between pb-4 border-b border-slate-100;
+}
+
+.kamar-filter-title {
+    @apply flex items-center gap-2 text-base font-bold text-[#022140];
+}
+
+.kamar-filter-reset {
+    @apply text-[11px] font-medium text-slate-500 hover:text-[#022140] underline transition;
+}
+
+.kamar-filter-group {
+    @apply py-4 border-b border-slate-100 last:border-b-0;
+}
+
+.kamar-filter-label {
+    @apply block text-xs fonte-semibold text-[#022140] mb-3;
+}
+
+.kamar-price-inputs {
+    @apply flex-items-center gap-2;
+}
+
+.kamar-price-input {
+    @apply w-full rounded-lg border border-slate-200 px-3 py-2 text-xs text-slate-700 placeholder:text-slate-400 focus:outline-none focus:border-[#022140] focus:ring-1 focus:ring-[#022140];
+}
+
+.kamar-checkbox-list {
+    @apply space-y-2.5;
+}
+
+.kamar-checkbox-item {
+    @apply flex items-center gap-2.5 text-xs text-slate-600 cursor-pointer select-none;
+}
+
+.kamar-checkbox {
+    @apply w-4 h-4 rounded border-slate-300 text-[#022140] focus:ring[#022140];
+}
+
+.kamar-filter-btn {
+    @apply mt-2 w-full bg-[#022140] hover:bg-[#032f5c] text-white text-xs font-semibold py-2.5 rounded-lg transition cursor-pointer;
+}
+
+.kamar-list-grid {
+    @apply lg:col-span-9 grid grid-cols-1 md:grid-cols-2 gap-6;
+}
+
+.kamar-list-card {
+    @apply bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-[0_4px_16px_rgb(0,0,0,0.03)] flex flex-col transition hover:shadow-[0_12px_28px_rgb(0,0,0,0.07)];
+}
+
+.kamar-list-card-featured {
+    @apply border-[#C59D4B];
+}
+
+.kamar-list-img-wrap {
+    @apply relative h-48 overflow-hidden bg-slate-100;
+}
+
+.kamar-list-img {
+    @apply w-full h-full object-cover transition duration-300 hover:scale-105;
+}
+
+.kamar-list-img-occupied {
+    @apply grayscale opacity-80;
+}
+
+.kamar-badge-available {
+    @apply absolute top-3 left-3 inline-flex items-center gap-1 bg-[#E9C46A] text-[#022140] text-[10px] font-bold px-2.5 py-1 rounded-full shadow-sm;
+}
+
+.kamar-badge-occupied {
+    @apply absolute top-3 left-3 inline-flex items-center gap-1 bg-[#022140] text-white text-[10px] font-bold px-2.5 py-1 rounded-full shadow-sm;
+}
+
+.kamar-list-body {
+    @apply p-5 flex flex-col flex-1;
+}
+
+.kamar-list-top {
+    @apply flex items-start justify-between gap-2;
+}
+
+.kamar-list-name {
+    @apply text-lg font-bold text-[#022140];
+}
+
+.kamar-list-name-muted {
+    @apply text-slate-500;
+}
+
+.kamar-type-badge {
+    @apply text-[10px] font-semibold text-[#022140] bg-[#EEF2F7] px-2.5 py-0.5 rounded;
+}
+
+.kamar-list-price {
+    @apply text-xl font-bold text-[#022140] mt-2;
+}
+
+.kamar-list-price-muted {
+    @apply text-slate-500;
+}
+
+.kamar-list-price span {
+    @apply text-xs font-normal text-slate-500;
+}
+
+.kamar-list-specs {
+    @apply grid grid-cols-2 gap-y-2 gap-x-3 mt-4 mb-5 text-xs text-slate-500;
+}
+
+.kamar-spec-item {
+    @apply flex items-center gap-1.5;
+}
+
+.kamar-btn-outline {
+    @apply mt-auto w-full inline-flex items-center justify-center gap-1.5 border border-[#022140] text-[#022140] hover:bg-[#022140] hover:text-white text-xs font-semibold py-2.5 rounded-lg transition;
+}
+
+.kamar-btn-disabled {
+    @apply mt-auto w-full inline-flex items-center justify-center bg-slate-200 text-slate-500 text-xs font-semibold py-2.5 rounded-lg cursor-not-allowed;
+}
+
+.detail-section {
+    @apply py-8 lg:py-12 bg-[#FDFBF9];
+}
+
+.detail-breadcrumb {
+    @apply flex items-center gap-2 text-[11px] font-medium uppercase tracking-wider text-slate-400 mb-6;
+}
+
+.detail-breadcrumb a {
+    @apply hover:text-[#022140] transition;
+}
+
+.detail-breadcrumb-active {
+    @apply text-[#022140] font-semibold;
+}
+
+.detail-top-grid {
+    @apply grid grid-cols-1 lg:grid-cols-12 gap-8 items-start;
+}
+
+/* Galeri Foto */
+.detail-gallery {
+    @apply lg:col-span-8 space-y-4;
+}
+
+.detail-main-img-wrap {
+    @apply rounded-2xl overflow-hidden bg-slate-100 h-[320px] sm:h-[420px] border border-slate-200;
+}
+
+.detail-main-img {
+    @apply w-full h-full object-cover;
+}
+
+.detail-thumb-grid {
+    @apply grid grid-cols-3 gap-4;
+}
+
+.detail-thumb-btn {
+    @apply rounded-xl overflow-hidden h-24 sm:h-28 border-2 border-transparent hover:border-[#C59D4B] transition cursor-pointer bg-slate-100;
+}
+
+.detail-thumb-img {
+    @apply w-full h-full object-cover;
+}
+
+/* Card Info Kanan */
+.detail-info-card {
+    @apply lg:col-span-4 bg-white rounded-2xl border border-slate-200 p-6 shadow-[0_8px_24px_rgb(0,0,0,0.04)];
+}
+
+.detail-status-badge {
+    @apply inline-block bg-[#E9C46A] text-[#022140] text-[10px] font-bold px-3 py-1 rounded-full mb-4;
+}
+
+.detail-title {
+    @apply text-2xl sm:text-3xl font-bold text-[#022140] leading-tight;
+}
+
+.detail-price {
+    @apply text-2xl font-bold text-[#022140] mt-3 pb-5 border-b border-slate-100;
+}
+
+.detail-price span {
+    @apply text-xs font-normal text-slate-500;
+}
+
+.detail-specs-list {
+    @apply space-y-3 py-5 border-b border-slate-100 text-xs text-slate-600;
+}
+
+.detail-spec-row {
+    @apply flex items-center gap-2.5;
+}
+
+.detail-actions {
+    @apply space-y-3 pt-5;
+}
+
+.detail-btn-primary {
+    @apply w-full inline-flex items-center justify-center gap-2 bg-[#022140] hover:bg-[#032f5c] text-white text-sm font-semibold py-3 rounded-lg transition;
+}
+
+.detail-btn-secondary {
+    @apply w-full inline-flex items-center justify-center gap-2 border border-slate-300 hover:border-[#022140] text-[#022140] text-sm font-semibold py-3 rounded-lg transition;
+}
+
+.detail-bottom-grid {
+    @apply grid grid-cols-1 lg:grid-cols-12 gap-8 mt-10 items-start;
+}
+
+.detail-content-col {
+    @apply lg:col-span-8 space-y-8;
+}
+
+.detail-heading {
+    @apply text-xl font-bold text-[#022140] pb-2 border-b-2 border-[#C59D4B] inline-block mb-4;
+}
+
+.detail-desc {
+    @apply text-sm text-slate-600 leading-relaxed space-y-4;
+}
+
+.detail-fasilitas-grid {
+    @apply grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4;
+}
+
+.detail-fasilitas-item {
+    @apply flex items-center gap-3 bg-white border border-slate-200 rounded-xl px-4 py-3.5 text-xs font-medium text-[#022140];
+}
+
+.detail-fasilitas-icon {
+    @apply w-8 h-8 rounded-full bg-[#EEF2F7] text-[#022140] flex items-center justify-center shrink-0;
+}
+
+.detail-rules-card {
+    @apply lg:col-span-4 bg-[#EEF2F5] rounded-2xl p-6 border-t-4 border-[#022140];
+}
+
+.detail-rules-title {
+    @apply flex items-center gap-2 text-base font-bold text-[#022140] mb-4;
+}
+
+.detail-rules-list {
+    @apply space-y-3 text-xs text-slate-600 leading-relaxed;
+}
+
+.detail-rules-item {
+    @apply flex items-start gap-2.5;
+}
+
+.detail-rules-check {
+    @apply text-[#C59D4B] shrink-0 mt-0.5;
+}
