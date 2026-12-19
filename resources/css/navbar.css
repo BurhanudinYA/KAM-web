@@ -1,0 +1,41 @@
+@references "tailwindcss";
+
+.home-navbar {
+    @apply sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-100;
+}
+
+.home-navbar-inner {
+    @apply max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between;
+}
+
+home-brand {
+    @apply flex items-center gap-2.5 text-[#022140] font-bold text-lg tracking-tight;
+}
+
+.home-brand-icon {
+    @apply w-7 h-7 rounded-full bg-[#C59D4B]/15 text-[#C59D4B] flex items-center justify-center;
+}
+
+.home-nav-links {
+    @apply hidden md:flex items-center h-full text-sm font-medium text-slate-600;
+}
+
+.home-nav-link {
+    @apply h-full flex items-center px-5 border-b-2 border-transparent hover:border-[#022140] hover:bg-[#022140]/5 hover:text-[#022140] transition duration-200;
+}
+
+.home-nav-link-active {
+    @apply text-[#022140] font-semibold border-b-2 border-[#022140];
+}
+
+.home-nav-actions {
+    @apply flex items-center gap-4 text-sm font-semibold;
+}
+
+.home-btn-login {
+    @apply text-slate-700 hover:text-[#022140] transition;
+}
+
+.home-btn-register {
+    @apply bg-[#022140] hover:bg-[#032f5c] text-white px-5 py-2 rounded-full transition;
+}
