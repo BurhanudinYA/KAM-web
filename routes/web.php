@@ -5,6 +5,7 @@ use App\Http\Controllers\Admin\PenyewaController;
 use App\Http\Controllers\Admin\KamarController;
 use App\Http\Controllers\Admin\BookingController;
 use App\Http\Controllers\Admin\PembayaranController;
+use App\Http\Controllers\Admin\LaporanController;
 
 use Illuminate\Support\Facades\Route;
 
@@ -33,5 +34,10 @@ Route::prefix('admin')->name('admin.')->group(function () {
     Route::delete('/pembayaran/{id}', [PembayaranController::class, 'destroy'])->name('pembayaran.destroy')->whereNumber('id');
 
     Route::view('/laporan', 'admin.placeholder', ['judul' => 'Laporan'])->name('laporan');
+    Route::get('/laporan', [LaporanController::class, 'index'])->name('laporan');
+    Route::get('/laporan/cetak', [LaporanController::class, 'print'])->name('laporan.print');
 });
+
+
+
 
