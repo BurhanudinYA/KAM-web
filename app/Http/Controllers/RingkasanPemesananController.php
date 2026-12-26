@@ -9,15 +9,15 @@ class RingkasanPemesananController extends Controller
     public function show(?string $kode = null)
     {
         $booking = $kode
-            ? Booking::where('kode_booking', $kode)->firstOrFail()
-            : Booking::latest()->first();
+            ? $this->findBookingByKode($kode)
+            : Booking::with(['kamar', 'calonPenyewa'])->latest('id_booking')->first();
 
         return view('ringkasan-pemesanan', compact('booking'));
     }
 
     public function cancel(string $kode)
     {
-        $booking = Booking::where('kode_booking', $kode)->firstOrFail();
+        $booking = $this->findBookingByKode($kode);
 
         if ($booking->status === 'pending') {
             $booking->update(['status' => 'dibatalkan']);
@@ -25,5 +25,14 @@ class RingkasanPemesananController extends Controller
         }
 
         return back()->with('error', 'Pemesanan tidak dapat dibatalkan.');
+    }
+
+    private function findBookingByKode(string $kode): Booking
+    {
+        if (! preg_match('/^(?:KAM-)?(\d+)$/i', $kode, $matches)) {
+            abort(404);
+        }
+
+        return Booking::with(['kamar', 'calonPenyewa'])->findOrFail((int) $matches[1]);
     }
 }
