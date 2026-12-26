@@ -8,6 +8,7 @@ use App\Http\Controllers\Admin\PembayaranController;
 use App\Http\Controllers\Admin\LaporanController;
 use App\Http\Controllers\Admin\KeluhanController;
 use App\Http\Controllers\Admin\AturanController;
+use App\Http\Controllers\Admin\PengaturanController;
 
 use Illuminate\Support\Facades\Route;
 
@@ -47,4 +48,10 @@ Route::prefix('admin')->name('admin.')->group(function () {
     Route::post('/aturan', [AturanController::class, 'store'])->name('aturan.store');
     Route::put('/aturan/{id}', [AturanController::class, 'update'])->name('aturan.update')->whereNumber('id');
     Route::delete('/aturan/{id}', [AturanController::class, 'destroy'])->name('aturan.destroy')->whereNumber('id');
+
+    // Pengaturan / Hak Akses Admin
+    Route::get('/pengaturan', [PengaturanController::class, 'index'])->name('pengaturan');
+    Route::post('/pengaturan', [PengaturanController::class, 'store'])->name('pengaturan.store');
+    Route::put('/pengaturan/{id}', [PengaturanController::class, 'update'])->name('pengaturan.update')->whereNumber('id');
+    Route::delete('/pengaturan/{id}', [PengaturanController::class, 'destroy'])->name('pengaturan.destroy')->whereNumber('id');
 });
