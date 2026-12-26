@@ -6,6 +6,8 @@ use App\Http\Controllers\Admin\KamarController;
 use App\Http\Controllers\Admin\BookingController;
 use App\Http\Controllers\Admin\PembayaranController;
 use App\Http\Controllers\Admin\LaporanController;
+use App\Http\Controllers\Admin\KeluhanController;
+use App\Http\Controllers\Admin\AturanController;
 
 use Illuminate\Support\Facades\Route;
 
@@ -33,11 +35,16 @@ Route::prefix('admin')->name('admin.')->group(function () {
     Route::patch('/pembayaran/{id}', [PembayaranController::class, 'update'])->name('pembayaran.update')->whereNumber('id');
     Route::delete('/pembayaran/{id}', [PembayaranController::class, 'destroy'])->name('pembayaran.destroy')->whereNumber('id');
 
-    Route::view('/laporan', 'admin.placeholder', ['judul' => 'Laporan'])->name('laporan');
     Route::get('/laporan', [LaporanController::class, 'index'])->name('laporan');
     Route::get('/laporan/cetak', [LaporanController::class, 'print'])->name('laporan.print');
+
+    // Keluhan
+    Route::get('/keluhan', [KeluhanController::class, 'index'])->name('keluhan');
+    Route::put('/keluhan/{id}/tanggapi', [KeluhanController::class, 'tanggapi'])->name('keluhan.tanggapi')->whereNumber('id');
+
+    // Aturan Kos
+    Route::get('/aturan', [AturanController::class, 'index'])->name('aturan');
+    Route::post('/aturan', [AturanController::class, 'store'])->name('aturan.store');
+    Route::put('/aturan/{id}', [AturanController::class, 'update'])->name('aturan.update')->whereNumber('id');
+    Route::delete('/aturan/{id}', [AturanController::class, 'destroy'])->name('aturan.destroy')->whereNumber('id');
 });
-
-
-
-
