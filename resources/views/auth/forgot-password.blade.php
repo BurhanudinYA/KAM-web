@@ -8,7 +8,7 @@
 <form action="#" method="POST" class="auth-form-login">
     @csrf
     <div>
-        <label for="email" class="auht-label">Alamat Email</label>
+        <label for="email" class="auth-label">Alamat Email</label>
         <div class="auth-input-wrapper">
             <span class="auth-input-icon">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
