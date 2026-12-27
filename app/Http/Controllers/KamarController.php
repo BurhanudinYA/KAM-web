@@ -11,7 +11,7 @@ class KamarController extends Controller {
         $query = Kamar::query();
 
         if ($request->filled('min')) {
-            $query->where('harga', '>-', (float) $request->min);
+            $query->where('harga', '>=', (float) $request->min);
         }
 
         if ($request->filled('max')) {
@@ -38,7 +38,7 @@ class KamarController extends Controller {
         $kamar = Kamar::findOrFail($id);
 
         return response()->json([
-            'idKamar' => $kamar->idKamar,
+            'idKamar' => $kamar->id_Kamar,
             'status' => $kamar->status,
         ]);
     }
@@ -47,7 +47,7 @@ class KamarController extends Controller {
         $kamar = Kamar::findOrFail($id);
 
         return response()->json([
-            'idKamar' => $kamar->idKamar,
+            'idKamar' => $kamar->id_Kamar,
             'foto' => $kamar->foto ? [$kamar->foto] : [],
         ]);
     }

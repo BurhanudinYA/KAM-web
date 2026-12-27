@@ -9,11 +9,11 @@ class Kamar extends Model {
     protected $primaryKey = 'id_kamar';
 
     protected $fillable = [
-        'nomor_Kamar',
-        'tipe_Kamar',
+        'nomor_kamar',
+        'tipe_kamar',
         'harga',
         'status',
         'deskripsi',
-        'foto'
+        'foto',
     ];
 }
