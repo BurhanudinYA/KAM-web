@@ -11,3 +11,4 @@ Route::post('/register', [AuthController::class, 'registrasi'])->name('register.
 
 Route::post('/logout', [AuthController::class, 'logout'])->name('logout');
 Route::get('lupa-kata-sandi', fn() => view('auth.forgot-password'))->name('password.request');
+Route::get('/', fn () => 'Berhasil login sebagai: ' . auth()->user()->nama)->name('home');
