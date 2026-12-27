@@ -38,7 +38,7 @@ class AuthController extends Controller {
             'nama' => ['required', 'string', 'max:255'],
             'username' => ['required', 'string', 'max:100', 'unique:users,username'],
             'email' => ['required', 'email', 'unique:users,email'],
-            'noHP' => ['nullable', 'string', 'max:20'],
+            'no_hp' => ['nullable', 'string', 'max:20'],
             'password' => ['required', 'string', 'min:8', 'confirmed'],
         ]);
 
@@ -46,7 +46,7 @@ class AuthController extends Controller {
             'nama' => $data['nama'],
             'username' => $data['username'],
             'email' => $data['email'],
-            'noHP' => $data['noHP'] ?? null,
+            'noHP' => $data['no_hp'] ?? null,
             'password' => $data['password'],
             'role' => 'calon_penyewa',
         ]);
